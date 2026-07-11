@@ -1,0 +1,6 @@
+{
+  "name": "SINTHIYA MOBILE SHOP",
+  "description": "A professional Mobile Shop Management System, POS billing terminal, and real-time stock inventory tracker built for seamless mobile store operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
